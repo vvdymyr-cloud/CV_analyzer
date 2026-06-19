@@ -1,0 +1,10 @@
+services:
+  cv-analyzer:
+    build: .
+    container_name: cv-analyzer
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    restart: unless-stopped
+    
